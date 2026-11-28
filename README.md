@@ -12,7 +12,8 @@
 
 | 版本 | 安装包 | 说明 |
 |:---|:---|:---|
-| **v1.1.0** | `MTHeyBallPen-1.1.0.dmg` | 新增 iPad 手写板（两端共用一个绘制栈、离线可用）、编号 1~1000 两种方式；macOS 15.0+ / iPadOS 18+，Universal 2，约 7.1 MB |
+| **v1.2.0** | `MTHeyBallPen-1.2.0.dmg` | 全屏视频里工具条/母球/设置页不再消失；⌥H 隐藏工具条、⌥R 击点归零、方向键/WASD 微调击点；设置页新增按键速查表；macOS 15.0+，Universal 2，约 6.6 MB |
+| v1.1.0 | `MTHeyBallPen-1.1.0.dmg` | 新增 iPad 手写板（两端共用一个绘制栈、离线可用）、编号 1~1000 两种方式；macOS 15.0+ / iPadOS 18+，Universal 2，约 7.1 MB |
 | v1.0.0 | `MTHeyBallPen-1.0.0.dmg` | 首个公开构建，11 种工具 + 母球击点浮窗 + 会话预设 + 截图录屏；macOS 15.0+，Universal 2，约 5.4 MB |
 
 ## 安装提醒
